@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Black Grill</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+    background-color: #000000;
+    color: #fff;
+    font-family: 'Arial', sans-serif;
+}
+
+.navbar {
+    background-color: #000;
+}
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
+    url('https://images.unsplash.com/photo-1544025162-d76694265947') center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.section {
+    padding: 60px 20px;
+}
+
+.card {
+    background-color: #7d3434;
+    border: none;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.btn-custom {
+    background-color: #c0392b;
+    color: #ffffff;
+}
+
+.btn-custom:hover {
+    background-color: #e74c3c;
+}
+
+.footer {
+    background-color: #000;
+    padding: 20px;
+    text-align: center;
+}
+
+img.menu-img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.booking-container {
+  background-color: #1a1a1a;
+  color: white;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 400px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+h2 { color: #e67e22; text-align: center; }
+
+.form-group { margin-bottom: 15px; }
+
+label { display: block; margin-bottom: 5px; font-size: 0.9rem; }
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #333;
+  background-color: #2b2b2b;
+  color: white;
+  box-sizing: border-box; /* Importante para el ancho */
+}
+
+.btn-submit {
+  width: 100%;
+  background-color: #e67e22;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.btn-submit:hover {
+  background-color: #d35400;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+<div class="container">
+<link rel="icon" href="https://i.ibb.co/84KNGhvS/Whats-App-Image-2026-03-22-at-4-56-15-PM.jpg">
+<a class="navbar-brand" href="#">The Black Grill</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#menu">Menú</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">Nosotros</a></li>
+<li class="nav-item"><a class="nav-link" href="https://www.instagram.com/thebl_ackgrill?igsh=NGZmMWZjNXlhbWhr&utm_source=qr">Instagam</a></li>
+<li class="nav-item"><a class="nav-link" href="https://www.facebook.com/profile.php?id=61572054104097">Facebook</a></li>
+<li class="nav-item"><a class="nav-link" href="https://www.tiktok.com/@the_blackgrill">TikTok</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>The Black Grill</h1>
+<p>The Black Grill: donde el fuego se respeta y el sabor se impone</p>
+<a href="#menu" class="btn btn-custom mt-3">Ver Menú</a>
+</div>
+</section>
+<!-- REG -->
+
+
+
+<!-- MENU -->
+<section id="menu" class="section">
+<div class="container">
+<h2 class="text-center mb-5">Menu</h2>
+<div class="row">
+
+<div class="col-md-4">
+<div class="card p-3">
+<img class="menu-img" src="https://i.ibb.co/rGbmVFfm/Whats-App-Image-2026-04-17-at-7-26-03-PM.jpg">
+<h4>Rib eye</h4>
+<p> Cocinado al asador con brasas de carbón para derretir su marmoleo, acompañado de verduras al vapor y salsa a un lado </p>
+<h4>$390</h4>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card p-3">
+<img class="menu-img" src="https://i.ibb.co/nqTXG6yb/Whats-App-Image-2026-04-17-at-7-26-04-PM-4.jpg">
+<h4>Picaña</h4>
+<p> Sellada a fuego directo para caramelizar su capa de grasa, servida con verduras salteadas, puré de papa con gravy y salsa. </p>
+<h4>$1,690</h4>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card p-3">
+<img class="menu-img" src="https://i.ibb.co/6cts3DSF/Whats-App-Image-2026-04-17-at-7-26-04-PM-1.jpg">
+<h4>Aguja norteña</h4>
+<p>Cocinada a la brasa para resaltar su suavidad, servida con chiles toreados, arroz y frijoles. </p>
+<h4>$260</h4>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card p-3">
+<img class="menu-img" src="https://i.ibb.co/9HcSsp3D/Whats-App-Image-2026-04-17-at-7-26-04-PM-3.jpg">
+<h4>Tomahawk</h4>
+<p> Asado lentamente a la parrilla para un término perfecto, acompañado de nopales asados con queso y salsa martajada. </p>
+<h4>$1,990</h4>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card p-3">
+<img class="menu-img" src="https://i.ibb.co/5WjXTB9R/Whats-App-Image-2026-04-17-at-7-26-04-PM-2.jpg">
+<h4>Arrachera tradicional</h4>
+<p>Asada rápidamente a fuego alto para mantener su jugosidad, acompañada de guacamole fresco, pico de gallo y limones. </p>
+<h4>$690</h4>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card p-3">
+<img class="menu-img" src="https://i.ibb.co/LdgJ7nPn/Whats-App-Image-2026-04-17-at-7-26-04-PM.jpg">
+<h4>New york</h4>
+<p>Cocinado al grill para lograr una costra dorada, servido con puré de papa cremoso y una salsa especial a un lado.</p>
+<h4>$290</h4>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section bg-dark">
+<div class="container text-center">
+<h2>Sobre Nosotros</h2>
+<p>En The Black Grill llevamos la experiencia del asador norteño a otro nivel. Cortes premium, fuego real y un ambiente que te hace sentir en el mejor steakhouse del norte de México.</p>
+</div>
+</section>
+
+ <section class="reg"></section>
+<div class="booking-container">
+  <h2>Reservar Mesa en The Black Grill</h2>
+  <form id="reservation-form">
+    <div class="form-group">
+      <label for="name">Nombre Completo</label>
+      <input type="text" id="name" name="name" placeholder="Ej. Juan Pérez" required>
+    </div>
+
+    <div class="form-group">
+      <label for="date">Fecha</label>
+      <input type="date" id="date" name="date" required>
+    </div>
+
+    <div class="form-group">
+      <label for="time">Hora</label>
+      <input type="time" id="time" name="time" required>
+    </div>
+
+    <div class="form-group">
+      <label for="guests">Número de Personas</label>
+      <select id="guests" name="guests">
+        <option value="1">1 persona</option>
+        <option value="2">2 personas</option>
+        <option value="3">3 personas</option>
+        <option value="4">4 personas</option>
+        <option value="5+">5 o más personas</option>
+      </select>
+    </div>
+
+    <button type="submit" class="btn-submit">Confirmar Reserva</button>
+  </form>
+</div>
+</div>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+<div class="container text-center">
+<h2>Contacto</h2>
+<p>📍 Monterrey, Nuevo León</p>
+<p>📞 81 0000 0000</p>
+<p>📧 theblackgrill8@gmail.com</p>
+</div>
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+<p>© 2026 The Black Grill - Todos los derechos reservados</p>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
